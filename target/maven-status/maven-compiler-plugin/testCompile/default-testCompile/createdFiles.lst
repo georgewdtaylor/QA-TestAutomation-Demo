@@ -1,0 +1,7 @@
+com/example/saucedemo/pages/InventoryPage.class
+com/example/saucedemo/hooks/Hooks.class
+com/example/saucedemo/runners/CucumberTestRunner.class
+com/example/saucedemo/support/DriverManager.class
+com/example/saucedemo/pages/BasePage.class
+com/example/saucedemo/pages/LoginPage.class
+com/example/saucedemo/steps/LoginSteps.class
