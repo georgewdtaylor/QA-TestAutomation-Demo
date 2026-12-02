@@ -1,3 +1,7 @@
+# target directory
+target/
+*/target/**
+
 # Compiled class file
 *.class
 
